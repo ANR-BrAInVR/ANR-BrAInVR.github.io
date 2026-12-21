@@ -1,5 +1,9 @@
 # Recording Scheduling Tests
 
+!!! note "Development archive — September–October 2026"
+    This page preserves earlier development tests and their original conclusions. Configuration choices and validation status refer to those experiments, not to the current field campaign. See [Methods](../methods.md) for the current methodological summary.
+
+
 | Current retained solution | Why |
 |---|---|
 | **Absolute GoPro Labs start/stop times for every acquisition window** | Each acquisition is independently anchored to a clock time, so delays from recording stop, processing or file finalization do not accumulate into later sessions. |

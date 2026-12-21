@@ -1,5 +1,5 @@
 /* =========================================================
-   LOGOS DES PROJETS DANS LA BARRE LATÉRALE GAUCHE
+   PROJECT LOGOS IN THE PRIMARY SIDEBAR
    ========================================================= */
 
 .md-sidebar--primary .md-sidebar__scrollwrap::before {
@@ -46,7 +46,7 @@ body.project-nemoreefrecord
 }
 
 /* =========================================================
-   IMAGES DE DOCUMENTATION
+   DOCUMENTATION IMAGES
    ========================================================= */
 
 .doc-image {
@@ -61,4 +61,76 @@ body.project-nemoreefrecord
   .doc-image {
     width: 100%;
   }
+}
+
+/* Shared image cards and thumbnail carousels — all projects. */
+.md-typeset .doc-image-cards > ul > li img {
+  display: block;
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: .2rem;
+}
+.md-typeset .doc-carousel {
+  margin: 1rem 0 1.6rem;
+  padding: .8rem;
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: .4rem;
+}
+.md-typeset .doc-carousel-controls:not([hidden]) {
+  display: flex;
+  align-items: center;
+  gap: .45rem;
+  margin-bottom: .65rem;
+}
+.md-typeset .doc-carousel button {
+  border: 1px solid var(--md-default-fg-color--lighter);
+  border-radius: .25rem;
+  padding: .3rem .65rem;
+  color: var(--md-default-fg-color);
+  background: var(--md-default-bg-color);
+  cursor: pointer;
+  font: inherit;
+  font-size: .75rem;
+}
+.md-typeset .doc-carousel button:hover { border-color: var(--md-accent-fg-color); }
+.md-typeset .doc-carousel :focus-visible { outline: 2px solid var(--md-accent-fg-color); outline-offset: 3px; }
+.doc-carousel-status { margin-left: auto; font-size: .7rem; color: var(--md-default-fg-color--light); }
+.doc-carousel-track {
+  display: flex;
+  gap: .75rem;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: thin;
+  padding-bottom: .4rem;
+}
+.md-typeset .doc-slide {
+  flex: 0 0 calc((100% - 1.5rem) / 3);
+  min-width: 0;
+  max-width: none;
+  margin: 0;
+  text-align: left;
+  scroll-snap-align: start;
+}
+.md-typeset .doc-slide a { display: block; }
+.md-typeset .doc-slide img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: .2rem; }
+.md-typeset .doc-slide figcaption { margin: .4rem 0 0; font-size: .65rem; line-height: 1.45; color: var(--md-default-fg-color--light); }
+@media (max-width: 760px) { .md-typeset .doc-slide { flex-basis: calc((100% - .75rem) / 2); } }
+@media (max-width: 480px) { .md-typeset .doc-slide { flex-basis: 84%; } .md-typeset .doc-image-cards > ul > li img { height: 190px; } }
+@media (prefers-reduced-motion: reduce) { .doc-carousel-track { scroll-behavior: auto; } }
+
+
+/* Shared opening image for all project landing pages. */
+.md-typeset img.doc-hero {
+  display: block;
+  width: 100%;
+  max-height: 520px;
+  object-fit: contain;
+  margin: 1.2rem auto .5rem;
+}
+
+
+/* Keep labelled diagrams fully visible in documentation cards. */
+.md-typeset .doc-image-cards > ul > li img.doc-card-diagram {
+  object-fit: contain;
 }

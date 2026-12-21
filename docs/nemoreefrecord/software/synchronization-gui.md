@@ -1,5 +1,9 @@
 # Synchronization GUI
 
+!!! note "Software scope"
+    The examples below use development datasets. They demonstrate offset estimation and visual inspection; they do not establish synchronization performance for every field deployment. See [Methods](../methods.md) for the current processing scope.
+
+
 | Current retained solution | Why |
 |---|---|
 | **Audio-based offset estimation + optional frame-by-frame visual verification** | Audio cross-correlation provides a fast first estimate for every sequence. When a common visual event or clock is visible, the estimate can be checked and refined directly in video frames. |

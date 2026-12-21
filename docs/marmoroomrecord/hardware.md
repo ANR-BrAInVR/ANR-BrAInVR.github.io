@@ -9,6 +9,7 @@ MarmoRoomRecord is built around eight synchronized GigE cameras installed around
 | Component | Description |
 |---|---|
 | Cameras | 8 × Basler ace 2 a2A1920-51gcBAS GigE cameras |
+| Lenses | CAM1: Kowa LM5NCL, 4.5 mm; CAM2–CAM8: Kowa LM4NCL, 3.5 mm |
 | Sensor output | 1920 × 1200 pixels, BayerRG8 |
 | Target acquisition rate | 50 frames per second per camera |
 | Synchronization | IEEE 1588 Precision Time Protocol (PTP) |
@@ -61,6 +62,19 @@ The current high-frame-rate configuration uses the following baseline settings:
 | Maximum resend requests | 4 |
 
 These values are still part of the validation process and may evolve as the full eight-camera system is stress-tested.
+
+---
+
+## Lenses
+
+The cameras use Kowa fixed-focal-length lenses with a **C-mount** and a **1/1.8-inch sensor format**. Lens assignment is as follows:
+
+| Camera(s) | Lens | Focal length | Aperture range | Minimum object distance (MOD) |
+|---|---|---|---|---|
+| CAM1 | [Kowa LM5NCL](https://www.kowa-lenses.com/fr/LM5NCL-Objectif-grand-angle-4.5mm-1-1.8-avec-monture-C/10097) | 4.5 mm | f/1.4–f/16 | 0.2 m |
+| CAM2–CAM8 | [Kowa LM4NCL](https://www.kowa-lenses.com/fr/LM4NCL-Objectif-grand-angle-3.5mm-1-1.8-avec-monture-C/10096) | 3.5 mm | f/1.4–f/16 | 0.2 m |
+
+This corresponds to **one 4.5 mm lens** and **seven 3.5 mm lenses**. The aperture ranges above are lens specifications, not the aperture settings used during acquisition.
 
 ---
 

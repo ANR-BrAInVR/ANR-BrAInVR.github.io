@@ -1,83 +1,43 @@
 # NemoVR
 
-<p align="center">
-<img src="../assets/logos/nemovr.png" width="64">
-</p>
+**Immersive virtual reality for freely swimming reef fish.**
 
-NemoVR is an immersive Virtual Reality platform developed for behavioral experiments in freely swimming reef fish.
+![External view of the NemoVR aquarium setup](../assets/nemovr/global_external_view.jpg){ .doc-hero }
 
-The system combines real-time tracking, virtual environment rendering and automated behavioral analysis in a closed-loop experimental framework.
+*The NemoVR experimental platform for controlled visual stimulation and behavioural recording.*
 
----
+## Scientific purpose
 
-## Overview
+NemoVR is designed to investigate how freely swimming reef fish respond to visual environments and social stimuli under controlled conditions. Virtual scenes make it possible to vary the visual information available to the animal while recording its movements and interactions.
 
-NemoVR is composed of two interconnected computers.
-
-| Computer     | Operating System | Main Responsibilities                             |
-| ------------ | ---------------- | ------------------------------------------------- |
-| Tracking PC  | Ubuntu Linux     | Detection, tracking and behavioral analysis       |
-| Rendering PC | Windows          | Unreal Engine, experiment control and visualization |
-
-The platform is organized around four main software modules.
-
-| Module      | Computer     | Role                                                  |
-| ----------- | ------------ | ----------------------------------------------------- |
-| Calibration | Tracking PC  | Camera calibration and system setup                   |
-| Tracking    | Tracking PC  | Real-time fish detection and tracking                 |
-| Rendering   | Rendering PC | VR environment rendering with Unreal Engine           |
-| Viewer      | Rendering PC | Experiment replay, visualization and post-processing  |
-
----
-
-## System Diagram
-
-*Documentation coming soon.*
-
----
+Real-time tracking and closed-loop rendering connect the animal's behaviour to the displayed environment. Within BrAInVR, these experiments complement natural-habitat recordings from NemoReefRecord and support comparisons between field observations and controlled aquarium experiments.
 
 ## Documentation
 
-<div class="grid cards" markdown>
+<div class="grid cards doc-image-cards" markdown>
 
--   <img src="../assets/nemovr/global_external_view.jpg" style="width:100%; height:220px; object-fit:cover;">
+-   <img src="../assets/nemovr/global_external_view.jpg" alt="NemoVR aquarium platform" loading="lazy">
 
     ## [Quick Start](quick-start.md)
 
-    Learn how to start the complete NemoVR system and launch an experiment.
+    Start the system and prepare a fish experiment.
 
--   <img src="../assets/nemovr/hardware.jpg" style="width:100%; height:220px; object-fit:cover;">
+-   <img src="../assets/nemovr/hardware.jpg" alt="NemoVR experimental equipment" loading="lazy">
 
-    ## [Hardware](hardware.md)
+    ## [Technical documentation](overview.md)
 
-    Description of the experimental setup, cameras, computers and acquisition hardware.
+    Explore the architecture, hardware and software supporting the experiments.
 
--   <img src="../assets/nemovr/viewer_2dvideo.png" style="width:100%; height:220px; object-fit:cover;">
+-   <img src="../assets/nemovr/viewer_2dvideo.png" alt="NemoVR viewer displaying tracking results" loading="lazy">
 
     ## [Viewer](software/viewer/index.md)
 
-    Visualization, replay and post-processing tools for tracking experiments.
+    Replay recordings together with tracking and pose-estimation data.
 
--   <img src="../assets/nemovr/software.jpg" style="width:100%; height:220px; object-fit:cover;">
+-   <img src="../assets/nemovr/software.jpg" alt="NemoVR software interface" loading="lazy">
 
-    ## [Software architecture](software/index.md)
+    ## [Troubleshooting](troubleshooting.md)
 
-    Overview of the NemoVR software modules.
+    Find checks and recovery procedures for routine operation.
 
 </div>
-
----
-
-## Software Modules
-
-| Module         | Computer     | Repository | Documentation                             |
-| -------------- | ------------ | ---------- |-------------------------------------------|
-| 🎯 Calibration | Tracking PC  | Coming soon | Coming soon                               |
-| 🐟 Tracking    | Tracking PC  | Coming soon | Coming soon                               |
-| 🧊 Rendering   | Rendering PC | Coming soon | Coming soon                               |
-| 🖥️ Viewer     | Rendering PC | [GitHub](https://github.com/ANR-BrAInVR/NemoVR-Viewer){ target="_blank" rel="noopener" } | [Documentation](software/viewer/index.md) |
-
----
-
-!!! info
-NemoVR is under active development. Documentation will be updated progressively as each software module is stabilized.

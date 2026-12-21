@@ -1,81 +1,37 @@
 # MarmoVR
 
-<p align="center">
-<img src="../assets/logos/marmovr.png" width="64">
-</p>
+**Immersive virtual reality for freely moving marmosets.**
 
-MarmoVR is an immersive Virtual Reality platform developed for behavioral experiments in freely moving marmosets.
+![MarmoVR cave with tracking cameras, projectors and two control workstations](../assets/marmovr/platform-overview.jpg){ .doc-hero }
 
-The system combines real-time tracking, pose estimation, virtual environment rendering and automated behavioral analysis in a closed-loop experimental framework.
+*The MarmoVR platform, with the immersive cave and the tracking and rendering workstations.*
 
----
+## Scientific purpose
 
-## Overview
+MarmoVR is designed to investigate how freely moving marmosets perceive and respond to visual environments and social stimuli. Virtual scenes allow selected features of an interaction to be controlled while the animal's movements and behaviour are recorded.
 
-MarmoVR is composed of two interconnected computers.
-
-| Computer     | Operating System | Main Responsibilities                              |
-| ------------ | ---------------- | -------------------------------------------------- |
-| Tracking PC  | Ubuntu Linux     | Detection, tracking, DeepLabCut, 3D reconstruction |
-| Rendering PC | Windows          | Unreal Engine, nDisplay, experiment control        |
-
-The platform is organized around four main software modules.
-
-| Module      | Computer     | Role                                                 |
-| ----------- | ------------ | ---------------------------------------------------- |
-| Calibration | Tracking PC  | Camera calibration and system setup                  |
-| Tracking    | Tracking PC  | Real-time detection, tracking and pose estimation    |
-| Rendering   | Rendering PC | VR environment rendering with Unreal Engine          |
-| Viewer      | Rendering PC | Experiment replay, visualization and post-processing |
-
----
-
-## System Diagram
-
-<img src="../assets/marmovr/MarmoVR-diagram.jpg" width="100%">
-
----
+The platform combines real-time tracking with closed-loop visual rendering, so the displayed environment can respond to the animal's position. Within BrAInVR, these controlled experiments complement observations of spontaneous group behaviour and support comparisons between naturalistic and experimentally controlled interactions.
 
 ## Documentation
 
-<div class="grid cards" markdown>
+<div class="grid cards doc-image-cards" markdown>
 
--   <img src="../assets/marmovr/Puppet%20in%20the%20cave.jpg" style="width:100%; height:220px; object-fit:cover;">
+-   <img src="../assets/marmovr/Puppet%20in%20the%20cave.jpg" alt="Virtual character displayed in the MarmoVR cave" loading="lazy">
 
     ## [Quick Start](quick-start.md)
 
-    Learn how to start the complete MarmoVR system and launch an experiment.
+    Start the system and prepare an experiment.
 
--   <img src="../assets/marmovr/Setup%20overview.png" style="width:100%; height:220px; object-fit:cover;">
+-   <img src="../assets/marmovr/Setup%20overview.png" alt="Overview of the MarmoVR experimental apparatus" loading="lazy">
 
-    ## [Hardware](hardware.md)
+    ## [Technical documentation](overview.md)
 
-    Description of the cave, cameras, lenses, computers, projectors and network architecture.
+    Explore the platform overview and system diagram, then the hardware and software documentation.
 
--   <img src="../assets/marmovr/Tracking%20UI%20running.png" style="width:100%; height:220px; object-fit:cover;">
-
-    ## [Software](software/index.md)
-
-    Overview of the tracking, rendering, calibration and viewer software modules.
-
--   <img src="../assets/marmovr/UE-models.png" style="width:100%; height:220px; object-fit:cover;">
+-   <img src="../assets/marmovr/UE-models.png" alt="Virtual environment used by MarmoVR" loading="lazy">
 
     ## [Troubleshooting](troubleshooting.md)
 
-    Common issues, checks and recovery procedures.
+    Find common checks and recovery procedures.
 
 </div>
-
-## Software Modules
-
-| Module         | Computer     | Repository                                                | Documentation |
-| -------------- | ------------ |-----------------------------------------------------------| ------------- |
-| 🎯 Calibration | Tracking PC  | Coming soon                                               | Coming soon   |
-| 🐒 Tracking    | Tracking PC  | [GitHub](https://github.com/ANR-BrAInVR/MarmoVR-Tracking){ target="_blank" rel="noopener" } | Coming soon   |
-| 🧊 Rendering   | Rendering PC | [GitHub](https://github.com/ANR-BrAInVR/MarmoVR){ target="_blank" rel="noopener" }          | Coming soon   |
-| 🖥️ Viewer     | Rendering PC | [GitHub](https://github.com/ANR-BrAInVR/MarmoVR-Viewer){ target="_blank" rel="noopener" }   | Coming soon   |
-
----
-
-!!! info
-MarmoVR is under active development. Documentation will be updated progressively as each software module is stabilized.

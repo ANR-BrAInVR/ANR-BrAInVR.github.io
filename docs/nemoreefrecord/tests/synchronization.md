@@ -1,5 +1,9 @@
 # Camera Synchronization Tests
 
+!!! note "Development archive — September–October 2026"
+    This page preserves earlier development tests and their original conclusions. Configuration choices and validation status refer to those experiments, not to the current field campaign. See [Methods](../methods.md) for the current methodological summary.
+
+
 | Current retained solution | Why |
 |---|---|
 | **Absolute scheduling + independent per-session synchronization measurement** | Precision Time alone does not keep the cameras aligned to the same frame, and the measured offsets are not consistently linear enough to predict with one correction per camera. Each sequence must therefore be measured independently. |

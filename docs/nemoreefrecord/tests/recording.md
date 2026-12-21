@@ -1,5 +1,9 @@
 # Recording & Battery Tests
 
+!!! note "Development archive — September–October 2026"
+    This page preserves earlier development tests and their original conclusions. Configuration choices and validation status refer to those experiments, not to the current field campaign. See [Methods](../methods.md) for the current methodological summary.
+
+
 | Current retained solution | Why |
 |---|---|
 | **4K 4:3, 60 fps, 8-bit, stabilization OFF** with short scheduled recording windows | Avoids the thermal issues observed with long 10-bit recordings and provides substantially better autonomy for repeated experimental sessions. |
