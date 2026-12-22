@@ -1,12 +1,10 @@
 # First results
 
-The focal species is ***Amphiprion maohiensis***, the **Polynesian clownfish** (Polynesian anemonefish). The eight reported deployments account for **3,762.37 GB of collected data**, approximately **3.76 TB**.
-
-This page reports acquisition progress and initial observations. Quantitative behavioural analyses and validated 3D reconstructions are not yet reported here.
+**Eight deployments · 3,762.37 GB collected (approximately 3.76 TB).** The focal species is *Amphiprion maohiensis*, the Polynesian clownfish. This page presents acquisition progress and descriptive observations, not yet quantified behavioural results.
 
 ## Field snapshots
 
-A selection of underwater views from the recording campaign. Photographs are presented without site names or precise locations; their order does not identify individual deployments. Select a thumbnail to open the larger image.
+Eight views from the campaign, labelled by site. Select a thumbnail for the larger image. GPS coordinates are not included.
 
 <div class="doc-carousel" role="region" aria-roledescription="carousel" aria-label="Underwater recording habitats">
   <div class="doc-carousel-controls" hidden>
@@ -16,98 +14,77 @@ A selection of underwater views from the recording campaign. Photographs are pre
     <span class="doc-carousel-status" aria-live="polite" aria-atomic="true"></span>
   </div>
   <div class="doc-carousel-track" tabindex="0" aria-label="Habitat photographs; scroll or use the arrow buttons">
-    <figure class="doc-slide" role="group" aria-roledescription="slide" aria-label="1 of 6">
+    <figure class="doc-slide" role="group" aria-roledescription="slide" aria-label="1 of 8">
       <a href="../../assets/nemoreefrecord/habitat-view-01.jpg" target="_blank" rel="noopener" aria-label="Open habitat photograph 1 at full size (new tab)">
-        <img src="../../assets/nemoreefrecord/habitat-thumb-01.jpg" alt="Anemone habitat surrounded by the camera structure." width="600" height="450" loading="lazy">
+        <img src="../../assets/nemoreefrecord/habitat-thumb-01.jpg" alt="Cooks Dive Deep — anemone habitat inside the camera structure." width="600" height="450" loading="lazy">
       </a>
-      <figcaption>Anemone habitat surrounded by the camera structure.</figcaption>
+      <figcaption>Cooks Dive Deep — anemone habitat inside the camera structure.</figcaption>
     </figure>
-    <figure class="doc-slide" role="group" aria-roledescription="slide" aria-label="2 of 6">
+    <figure class="doc-slide" role="group" aria-roledescription="slide" aria-label="2 of 8">
       <a href="../../assets/nemoreefrecord/habitat-view-02.jpg" target="_blank" rel="noopener" aria-label="Open habitat photograph 2 at full size (new tab)">
-        <img src="../../assets/nemoreefrecord/habitat-thumb-02.jpg" alt="Complementary camera views around a reef habitat." width="600" height="450" loading="lazy">
+        <img src="../../assets/nemoreefrecord/habitat-thumb-02.jpg" alt="Heather — complementary views around the reef habitat." width="600" height="450" loading="lazy">
       </a>
-      <figcaption>Complementary camera views around a reef habitat.</figcaption>
+      <figcaption>Heather — complementary views around the reef habitat.</figcaption>
     </figure>
-    <figure class="doc-slide" role="group" aria-roledescription="slide" aria-label="3 of 6">
+    <figure class="doc-slide" role="group" aria-roledescription="slide" aria-label="3 of 8">
       <a href="../../assets/nemoreefrecord/habitat-view-03.jpg" target="_blank" rel="noopener" aria-label="Open habitat photograph 3 at full size (new tab)">
-        <img src="../../assets/nemoreefrecord/habitat-thumb-03.jpg" alt="Anemones within the multi-camera observation volume." width="600" height="450" loading="lazy">
+        <img src="../../assets/nemoreefrecord/habitat-thumb-03.jpg" alt="Jules — anemones within the observation volume." width="600" height="450" loading="lazy">
       </a>
-      <figcaption>Anemones within the multi-camera observation volume.</figcaption>
+      <figcaption>Jules — anemones within the observation volume.</figcaption>
     </figure>
-    <figure class="doc-slide" role="group" aria-roledescription="slide" aria-label="4 of 6">
+    <figure class="doc-slide" role="group" aria-roledescription="slide" aria-label="4 of 8">
       <a href="../../assets/nemoreefrecord/habitat-view-04.jpg" target="_blank" rel="noopener" aria-label="Open habitat photograph 4 at full size (new tab)">
-        <img src="../../assets/nemoreefrecord/habitat-thumb-04.jpg" alt="Camera structure positioned above a reef habitat." width="600" height="450" loading="lazy">
+        <img src="../../assets/nemoreefrecord/habitat-thumb-04.jpg" alt="Cooks Alannah — camera structure above the reef habitat." width="600" height="450" loading="lazy">
       </a>
-      <figcaption>Camera structure positioned above a reef habitat.</figcaption>
+      <figcaption>Cooks Alannah — camera structure above the reef habitat.</figcaption>
     </figure>
-    <figure class="doc-slide" role="group" aria-roledescription="slide" aria-label="5 of 6">
+    <figure class="doc-slide" role="group" aria-roledescription="slide" aria-label="5 of 8">
       <a href="../../assets/nemoreefrecord/habitat-view-05.jpg" target="_blank" rel="noopener" aria-label="Open habitat photograph 5 at full size (new tab)">
-        <img src="../../assets/nemoreefrecord/habitat-thumb-05.jpg" alt="Reef habitat framed by the mounted cameras." width="600" height="450" loading="lazy">
+        <img src="../../assets/nemoreefrecord/habitat-thumb-05.jpg" alt="Isla’s Marker — reef habitat framed by the mounted cameras." width="600" height="450" loading="lazy">
       </a>
-      <figcaption>Reef habitat framed by the mounted cameras.</figcaption>
+      <figcaption>Isla’s Marker — reef habitat framed by the mounted cameras.</figcaption>
     </figure>
-    <figure class="doc-slide" role="group" aria-roledescription="slide" aria-label="6 of 6">
+    <figure class="doc-slide" role="group" aria-roledescription="slide" aria-label="6 of 8">
       <a href="../../assets/nemoreefrecord/habitat-view-06.jpg" target="_blank" rel="noopener" aria-label="Open habitat photograph 6 at full size (new tab)">
-        <img src="../../assets/nemoreefrecord/habitat-thumb-06.jpg" alt="Fish and reef habitat within the recording area." width="600" height="450" loading="lazy">
+        <img src="../../assets/nemoreefrecord/habitat-thumb-06.jpg" alt="Hilton Yellow Fiona — fish within the recording area." width="600" height="450" loading="lazy">
       </a>
-      <figcaption>Fish and reef habitat within the recording area.</figcaption>
+      <figcaption>Hilton Yellow Fiona — fish within the recording area.</figcaption>
+    </figure>
+    <figure class="doc-slide" role="group" aria-roledescription="slide" aria-label="7 of 8">
+      <a href="../../assets/nemoreefrecord/habitat-view-07.jpg" target="_blank" rel="noopener" aria-label="Open habitat photograph 7 at full size (new tab)">
+        <img src="../../assets/nemoreefrecord/habitat-thumb-07.jpg" alt="Hibiscus — anemone habitat and surrounding reef fish." width="600" height="450" loading="lazy">
+      </a>
+      <figcaption>Hibiscus — anemone habitat and surrounding reef fish.</figcaption>
+    </figure>
+    <figure class="doc-slide" role="group" aria-roledescription="slide" aria-label="8 of 8">
+      <a href="../../assets/nemoreefrecord/habitat-view-08.jpg" target="_blank" rel="noopener" aria-label="Open habitat photograph 8 at full size (new tab)">
+        <img src="../../assets/nemoreefrecord/habitat-thumb-08.jpg" alt="Rivermouth 3 — camera coverage over the reef habitat." width="600" height="450" loading="lazy">
+      </a>
+      <figcaption>Rivermouth 3 — camera coverage over the reef habitat.</figcaption>
     </figure>
   </div>
 </div>
 
-## Acquisition progress
+## Sites and collected data
 
-The supplied field log documents **eight deployments between late October and early December 2026**. This count describes logged deployment operations, including recordings affected by camera or installation problems. It is not a count of complete, validated eight-camera datasets.
+| Site | Deployment start | Approx. survey depth (m) | Collected data (GB) |
+|---|---|---:|---:|
+| Cooks Dive Deep | 2026-10-27 | 6.5 | 332.56 |
+| Hilton Yellow Fiona | 2026-11-05 | 2.5 | 394.85 |
+| Cooks Alannah | 2026-11-09 | 4 | 435.41 |
+| Heather | 2026-11-17 | 2.5 | 434.91 |
+| Hibiscus | 2026-11-18 | 3 | 474.02 |
+| Jules | 2026-12-01 | 3 | 377.26 |
+| Isla’s Marker | 2026-12-08 | 2.5 | 684.69 |
+| Rivermouth 3 | 2026-12-09 | 2.5 | 628.67 |
+| **Total — 8 deployments** | | | **3,762.37** |
 
-| Indicator | Current summary |
-|---|---|
-| Logged field deployments | 8 in the supplied campaign log |
-| Camera configuration | 8 cameras per deployment; actual availability varies |
-| Acquisition pattern | Scheduled 7-minute sequences, separated by pauses, with a night-time break |
-| Planned recording in the documented 12-window schedule | 84 minutes per camera; calibration allocation depends on the workflow |
-| Planned cumulative video for that schedule | 11.2 camera-hours if all 8 cameras complete all windows |
-| Collected data volume | **3,762.37 GB** across the 8 reported deployments (approximately **3.76 TB**) |
-| Actual recorded duration | To be consolidated from the acquired files |
-| Complete sequences suitable for analysis | To be established by recording, calibration and synchronization checks |
+Depths come from the supplied site catalogue and are approximate survey values. Volumes reproduce the reported inventory; the TB summary uses 1,000 GB per TB. Dates refer to installation, not recovery. These records cover late October to early December 2026 and do not imply that every camera completed every window.
 
-*Inventory updated on 21 December 2026 from the reported deployment volumes. The figures describe the eight listed deployments, not necessarily every recording acquired by that date.*
+## Initial observations and acquisition quality
 
-## Collected data volume
+Field notes describe clownfish around their host anemones, a spawning event and visits by other reef animals. They also report incomplete or truncated camera recordings, variable current conditions, installation difficulties and possible camera movement after calibration.
 
-The inventory below reports data collected for each deployment. Neutral deployment identifiers are used in place of site names; the mapping to the private field log is not published.
+Collected data volume does not determine usable observation time. A file inventory must establish complete camera coverage, common recording intervals and calibration/synchronization suitability before quantitative analysis. Planned calibration and behavioural durations are defined once in the [Methods schedule](methods.md#current-method-2-programme); actual campaign durations remain to be consolidated from the files.
 
-| Deployment | Reported volume (GB) |
-|---|---:|
-| D01 | 332.56 |
-| D02 | 394.85 |
-| D03 | 435.41 |
-| D04 | 434.91 |
-| D05 | 474.02 |
-| D06 | 377.26 |
-| D07 | 684.69 |
-| D08 | 628.67 |
-| **Total — 8 deployments** | **3,762.37** |
-
-Volumes are reproduced from the supplied inventory, where they were expressed in Go, and labelled GB in this English documentation. The approximate TB summary uses 1,000 GB per TB; these values have not been independently remeasured from the source files.
-
-Collected volume is an acquisition indicator. It does not establish the duration of undisturbed behaviour, the number of complete eight-camera sequences or the amount of footage validated for reconstruction. Those quantities require file-level quality control.
-
-## How recording effort is counted
-
-A **deployment** is one installation of the system at a study site. A **sequence** is one scheduled acquisition window. A **camera recording** is the footage from one camera within a sequence; file splitting may produce several files for that recording.
-
-One hour observed simultaneously by eight cameras represents **one hour of observation** and **eight camera-hours of video**. For a complete 12 × 7-minute schedule, the planned recording duration is 84 minutes per camera and the planned cumulative video duration is 672 minutes across eight cameras. With manual calibration (Method 1), calibration is recorded separately. With preprogrammed calibration (Method 2), if the first of those 12 windows is used for calibration, 11 windows (77 minutes) remain for behavioural recording. Extra calibration windows or additional recordings must be counted separately.
-
-Actual usable observation time must be calculated from the common recording interval of the required cameras, after excluding missing, truncated or unsuitable sequences. It must not be inferred simply from the programmed schedule.
-
-## Initial field observations
-
-Field notes report clownfish around host anemones, a spawning event, and visits by other reef animals. These observations illustrate the kinds of events captured by the platform; they are descriptive field records rather than quantified behavioural results.
-
-## Acquisition limitations
-
-The campaign log records incomplete or missing camera recordings, variable current conditions, difficulties stabilizing the structure and possible camera movement after calibration. These issues are relevant to recording completeness and the suitability of individual sequences for reconstruction.
-
-The next reporting step is a file-based inventory separating acquired footage, complete multi-camera sequences and sequences validated for analysis. Representative clips can then be added with neutral captions and without identifying study sites.
-
-See [Field procedures](field-procedures.md) for the acquisition workflow and [Methods](methods.md) for calibration and synchronization requirements.
+For deployment operations, see [Field procedures](field-procedures.md).

@@ -2,104 +2,58 @@
 
 ![Example GoPro Labs QR code, instruction string and acquisition settings](../assets/nemoreefrecord/qr-configuration-example.webp){ .doc-hero }
 
-*Example from the field protocol: a QR code with its instruction string and camera settings. Generate deployment-specific QR codes with the [GoPro Labs Custom QR Code Creator](https://gopro.github.io/labs/control/custom/).*
+*Earlier QR-code example and camera settings. The current Method 2 programme adds two calibration windows before the 12 behavioural recordings. Generate deployment-specific codes with the [GoPro Labs Custom QR Code Creator](https://gopro.github.io/labs/control/custom/).*
 
-This page describes the acquisition system and the processing principles used by NemoReefRecord. It separates the current field protocol from earlier development experiments.
-
-The focal species is *Amphiprion maohiensis*, the Polynesian anemonefish (Polynesian clownfish). Taxonomic reference: [O’Donnell, Beldade, Johns & Bernardi (2025), species description](https://doi.org/10.3897/zookeys.1244.141409).
+Generate acquisition QR codes and check the recording programme here. For underwater handling, see [Field procedures](field-procedures.md). The focal species is *Amphiprion maohiensis* ([species description](https://doi.org/10.3897/zookeys.1244.141409)).
 
 ## QR-code generation and scheduling
 
-GoPro Labs QR codes carry both the camera configuration and the acquisition instructions. The workflow is: **choose the calibration method → define the complete schedule → generate the QR code → verify that each camera has accepted it**.
+### Current Method 2 programme
 
-### 1. Initialize the camera clocks
+The QR code is scanned **above water**, with acceptance checked on all eight cameras. It schedules **two additional three-minute calibration recordings**, followed by **12 seven-minute behavioural recordings**. Calibration does not replace a behavioural sequence.
 
-Before programming a deployment, check the date, local time and timezone of the device used to display the time code, then present [GoPro Labs Precision Time](https://gopro.github.io/labs/control/precisiontime/) to each camera.
+![Method 2 timeline: calibration at 10:00–10:03 and 10:08–10:11, followed by the first behavioural recording at 10:15–10:22](../assets/nemoreefrecord/calibration-behaviour-timeline.svg)
 
-Clock initialization, scheduled start times and inter-camera alignment are separate operations. Matching schedules do not establish that the cameras expose corresponding frames simultaneously.
-
-### 2. Choose the calibration method and schedule
-
-Two workflows are used in the field:
-
-| Workflow | Calibration | When the schedule QR is scanned | Main practical constraint |
+| Recording | Start | Stop | Role |
 |---|---|---|---|
-| **Method 1 — manual calibration** | Start and stop each camera manually underwater, moving the calibration target through the shared recording volume | Underwater, after calibration, using the version for the next planned start time | Buttons are difficult to operate underwater; reflections can prevent QR recognition |
-| **Method 2 — preprogrammed acquisition** | Use the first scheduled recording for calibration | Above water, before immersion, with acceptance checked on all cameras | Divers must be ready for the fixed calibration window |
+| Calibration 1 | 10:00 | 10:03 | Dedicated calibration window |
+| Calibration 2 | 10:08 | 10:11 | Second dedicated calibration window |
+| Behavioural recording 1 | 10:15 | 10:22 | First of the 12 behavioural windows |
+| Behavioural recordings 2–12 | As specified in the deployment programme | Seven minutes after each start | Remaining behavioural windows, including the next morning after the night-time break |
 
-Method 2 removes the need to scan a QR code underwater and reduces the risk of losing acquisitions because a camera never accepted its schedule. It requires the dive and installation to be timed around the first programmed recording.
+The full Method 2 programme therefore contains **14 windows per camera**: **6 minutes of calibration + 84 minutes of behavioural recording = 90 minutes of programmed footage**. For eight cameras, the planned total is **12 camera-hours**, including **11.2 camera-hours of behavioural footage**. These are programmed durations, not measured campaign totals.
 
-Prepare the required start-time variants before departure, for example a **09:00-start** version and a **10:00-start** version. The complete sequence of start and stop times must be reviewed for each variant, including the night-time break and next-day restart; changing only the first start time is insufficient.
+Divers must finish installation before the first calibration window and leave before behavioural recording starts. The [two operational workflows](field-procedures.md#3-calibration-and-programming-two-methods) describe the practical trade-offs.
 
-The field protocol uses **12 scheduled recordings of 7 minutes**, separated by hourly intervals and a night-time break. If Method 2 uses the first of those 12 windows for calibration, **11 windows remain for behavioural recording**. A separate calibration window followed by 12 behavioural windows is a different schedule and must be programmed explicitly.
+### Generate and verify the QR code
 
-### 3. Prepare the instruction string
+1. Check the date, local time and timezone of the display device, then initialize each camera clock with [GoPro Labs Precision Time](https://gopro.github.io/labs/control/precisiontime/).
+2. Select the instruction version for the deployment. For Method 2, verify both calibration windows **and all 12 behavioural windows**, including the night-time break and next-day restart.
+3. Open the [GoPro Labs Custom QR Code Creator](https://gopro.github.io/labs/control/custom/), use **Reset page**, and paste the complete instruction into **Additional Commands**.
+4. Check the displayed instruction string, save the QR image or shareable URL, and label it with its start time and revision. Keep a printed, water-resistant copy for field use.
+5. Present it to every camera individually and confirm acceptance. Method 2 is programmed above water; Method 1 is programmed underwater after manual calibration.
 
-The original field protocol provides this configuration prefix:
+Use a single instruction string without PDF line breaks. The configuration prefix retained from the field protocol is:
 
 ```text
 mVr4Tp60fWd0e0bHs180Mg0oW0oD0oB0oS1oV9!B0oV0
 ```
 
-| Instruction | Setting described in the field protocol |
-|---|---|
-| `mV` | Video mode |
-| `r4T` | 4K, 4:3 |
-| `p60` | Nominal 60 fps |
-| `fW` | Wide lens |
-| `d0` | 8-bit colour |
-| `e0` | Stabilization off |
-| `bH` | High bitrate |
-| `s180M` | Minimum shutter-angle setting of 180°, where available |
-| `g0` | GPS off |
-| `oW0` | Wireless off |
-| `oD0` | LEDs off |
-| `oB0` | Display brightness at minimum |
-| `oS1` | Screen timeout after 1 minute |
-| `oV9!B0oV0` | Audible acknowledgement in the protocol, followed by muted beeps |
-
-Append each acquisition window as an explicit start/stop pair. For example, the original protocol uses the following pair for a seven-minute window:
+Append the deployment's explicit start/stop pairs. A seven-minute window beginning at 10:15 has the form:
 
 ```text
-!10:30SoDO!10:37E
+!10:15SoDO!10:22E
 ```
 
-The start/stop times define the recording window. The embedded `oDO` is retained from the original field instruction. This configuration string does not replace checking the audio settings in [Camera configuration](#camera-configuration) on the cameras.
+The photo at the top and the archived 10:30 example below predate the added calibration windows; they illustrate the QR workflow, not the complete current Method 2 programme. Keep the actual camera-tested instruction with the deployment record.
 
-### 4. Generate the QR code
+??? example "Earlier 10:30 programme — historical reference"
 
-1. Open the [GoPro Labs Custom QR Code Creator](https://gopro.github.io/labs/control/custom/).
-2. Start from a clean form using **Reset page**, so previous selections do not add unintended instructions.
-3. Paste the complete configuration and schedule string into **Additional Commands**, as specified in the original field protocol.
-4. Check the displayed instruction string and its start/stop times against the intended deployment schedule.
-5. Save the generated image using **Copy Image to Clipboard**, or retain its shareable URL with **Copy URL to Clipboard**.
-6. Label the saved version with its start time, schedule revision and calibration method. Prepare a printed, water-resistant copy for field use.
+    This earlier instruction contains 12 seven-minute acquisition windows and no scheduled calibration. It is not the current 14-window Method 2 programme.
 
-Keep the instruction as a single string without line breaks introduced by copying from a PDF. The illustrative image at the top of this page is an example, not a universal deployment schedule.
-
-### Example preserved from the original field protocol
-
-The supplied protocol includes a **10:30-start example**, with eight afternoon windows and four windows the following morning. It is shown here to document how the full instruction is assembled; the current deployment may instead use a different start-time version.
-
-| Period | Programmed starts | Duration |
-|---|---|---|
-| Day 1 | 10:30, 11:30, 12:30, 13:30, 14:30, 15:30, 16:30, 17:30 | 7 minutes each |
-| Overnight | No programmed recordings | Night-time break |
-| Day 2 | 06:30, 07:30, 08:30, 09:30 | 7 minutes each |
-
-```text
-mVr4Tp60fWd0e0bHs180Mg0oW0oD0oB0oS1oV9!B0oV0!10:30SoDO!10:37E!11:30SoDO!11:37E!12:30SoDO!12:37E!13:30SoDO!13:37E!14:30SoDO!14:37E!15:30SoDO!15:37E!16:30SoDO!16:37E!17:30SoDO!17:37E!06:30SoDO!06:37E!07:30SoDO!07:37E!08:30SoDO!08:37E!09:30SoDO!09:37E
-```
-
-These 12 windows represent **84 minutes of scheduled recording per camera**, or **11.2 camera-hours** across eight cameras if all windows are completed. The division between calibration and behavioural footage depends on the selected workflow.
-
-### 5. Confirm acceptance on every camera
-
-Present the generated QR code to each camera individually and check its acknowledgement before moving on to the next camera. Keep the final instruction string, QR image and calibration method with the private deployment record.
-
-For Method 1, this check takes place underwater after manual calibration. For Method 2, complete it above water before immersion. Programming all cameras above water avoids relying on QR readability through reflections during the dive.
-
-The operational steps for both methods are described in [Field procedures](field-procedures.md#3-calibration-and-programming-two-methods).
+    ```text
+    mVr4Tp60fWd0e0bHs180Mg0oW0oD0oB0oS1oV9!B0oV0!10:30SoDO!10:37E!11:30SoDO!11:37E!12:30SoDO!12:37E!13:30SoDO!13:37E!14:30SoDO!14:37E!15:30SoDO!15:37E!16:30SoDO!16:37E!17:30SoDO!17:37E!06:30SoDO!06:37E!07:30SoDO!07:37E!08:30SoDO!08:37E!09:30SoDO!09:37E
+    ```
 
 ## Hardware and geometry
 
@@ -111,63 +65,36 @@ Camera orientation is adjusted to habitat relief during installation. Camera pos
 
 The supplied field protocol specifies the following settings. These describe the acquisition configuration, not measured performance for every recorded file.
 
-| Parameter | Field setting |
-|---|---|
-| Resolution and aspect ratio | 4K, 4:3 |
-| Frame rate | Nominal 60 fps |
-| Digital lens | Wide |
-| Colour depth | 8-bit |
-| Stabilization | Off |
-| Video bitrate | High |
-| Shutter setting | 180° minimum shutter-angle setting in the field instruction |
-| GPS and wireless | Off |
-| Display | Minimum brightness; automatic screen timeout |
-| Recording schedule | Explicit start and stop times for each acquisition window |
+| Parameter | Field setting | GoPro Labs instruction |
+|---|---|---|
+| Camera mode | Video | `mV` |
+| Resolution and aspect ratio | 4K, 4:3 | `r4T` |
+| Frame rate | Nominal 60 fps | `p60` |
+| Digital lens | Wide | `fW` |
+| Colour depth | 8-bit | `d0` |
+| Stabilization | Off | `e0` |
+| Video bitrate | High | `bH` |
+| Shutter setting | Minimum shutter angle of 180°, where available | `s180M` |
+| GPS and wireless | Off | `g0`, `oW0` |
+| LEDs | Off | `oD0` |
+| Display | Minimum brightness; one-minute screen timeout | `oB0`, `oS1` |
+| Audible acknowledgement | Acknowledgement in the field instruction, then muted | `oV9!B0oV0` |
+| Recording schedule | Explicit start and stop times | Start/stop pairs for each window |
 
 The field protocol also specifies 32-bit float RAW audio, 0 dB gain, limiting off and wind reduction off. Audio availability and quality should be checked in the files used for synchronization.
 
-## Temporal alignment
+## Calibration and temporal alignment
 
-Precision Time is used to initialize the camera clocks before deployment. Earlier development experiments showed sequence-dependent inter-camera offsets, so a single fixed correction must not be assumed valid for the whole deployment.
+The calibration target, called the “molecule” by the field team, is moved slowly through the observation volume at different positions and orientations so that it is visible to multiple cameras. Keep the calibrated geometry fixed; camera or structure movement requires reassessment before 3D reconstruction.
 
-The synchronization workflow estimates offsets independently for each acquisition sequence from shared audio, then uses a common visual event for inspection or refinement when one is available. Natural underwater audio may not provide an unambiguous correlation peak in every sequence.
+Clock initialization, scheduled acquisition and frame-level alignment are separate operations. Earlier development tests showed sequence-dependent inter-camera offsets. Estimate offsets for each sequence from shared audio, and inspect a common visual event when available. Use each file's actual frame rate when converting time offsets to frames.
 
-Use the actual frame rate reported by each file when converting time offsets to frames. A nominal 60 fps setting may be represented as approximately 59.94 fps in the recording metadata.
+The [Synchronization GUI](software/synchronization-gui.md) supports audio offset estimation and frame-by-frame inspection. Source code: [NemoReefRecord-GoProSync](https://github.com/ANR-BrAInVR/NemoReefRecord-GoProSync). Calibration suitability, synchronization and reconstruction accuracy must be checked before quantitative analysis.
 
-The [Synchronization GUI](software/synchronization-gui.md) provides audio offset estimation and frame-by-frame inspection. Its development examples do not constitute validation of every field sequence. Sequence-level synchronization and the generation of validated synchronized outputs remain distinct processing steps.
+## Site selection
 
-Source code: [NemoReefRecord-GoProSync](https://github.com/ANR-BrAInVR/NemoReefRecord-GoProSync).
-
-## Spatial calibration
-
-A dedicated calibration target is recorded at multiple positions and orientations throughout the observation volume after installation. Calibration recordings are retained with the original videos.
-
-Calibration is required to relate the camera views for 3D reconstruction. The acquisition of a calibration sequence does not by itself demonstrate reconstruction accuracy. Calibration suitability and reconstruction error must be evaluated before reporting quantitative trajectories.
-
-## Data organization and quality control
-
-Retain original camera files, calibration recordings, instruction versions and acquisition notes. Keep derived synchronization and reconstruction outputs separate from the originals.
-
-| Check | Purpose |
-|---|---|
-| File integrity and duration | Identify unreadable, missing or truncated recordings |
-| Camera coverage and common interval | Establish which views overlap in time and space |
-| Geometry and calibration | Identify camera movement and unsuitable calibration recordings |
-| Temporal alignment | Estimate and verify sequence-specific camera offsets |
-| Reconstruction quality | Establish whether derived 3D measurements meet the analysis requirements |
-
-Data volume depends on the configuration and acquired footage. Current campaign totals should be calculated from the files; storage estimates from earlier test cycles are not campaign measurements.
-
-## Site selection and public reporting
-
-Field surveys conducted by students identify potential recording sites containing host sea anemones and clownfish. These candidate sites are then assessed for their scientific relevance and suitability for multi-camera recording, including habitat configuration, camera coverage and deployment conditions. Only selected candidates are retained as study sites.
-
-This reconnaissance is an integral part of the project: identifying an anemone does not automatically make its location suitable for recording. Habitat geometry, the observed fish group and the feasibility of positioning a stable camera structure all inform the assessment.
-
-Precise study-site locations and identifying field records are not included in this public documentation.
-
-Public images and clips use neutral identifiers and are checked separately from the private field archive.
+Students survey anemone habitats before the research team assesses candidate sites for scientific relevance, fish-group observations, camera coverage and installation feasibility. Only selected candidates become study sites. [First results](first-results.md) presents named sites and available survey information; GPS coordinates are withheld.
 
 ## Development archive
 
-Earlier battery, field-of-view, scheduling and synchronization experiments are retained in the [Development archive](tests/index.md). They document the development history and are not the current field procedure.
+Earlier battery, field-of-view, scheduling and synchronization experiments are retained in the [Development archive](tests/index.md). They document development history rather than the current field procedure.
