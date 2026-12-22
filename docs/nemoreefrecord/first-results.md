@@ -18,49 +18,49 @@ Eight views from the campaign, labelled by site. Select a thumbnail for the larg
       <a href="../../assets/nemoreefrecord/habitat-view-01.jpg" target="_blank" rel="noopener" aria-label="Open habitat photograph 1 at full size (new tab)">
         <img src="../../assets/nemoreefrecord/habitat-thumb-01.jpg" alt="Cooks Dive Deep — anemone habitat inside the camera structure." width="600" height="450" loading="lazy">
       </a>
-      <figcaption>Cooks Dive Deep — anemone habitat inside the camera structure.</figcaption>
+      <figcaption>Cooks Dive Deep</figcaption>
     </figure>
     <figure class="doc-slide" role="group" aria-roledescription="slide" aria-label="2 of 8">
       <a href="../../assets/nemoreefrecord/habitat-view-02.jpg" target="_blank" rel="noopener" aria-label="Open habitat photograph 2 at full size (new tab)">
         <img src="../../assets/nemoreefrecord/habitat-thumb-02.jpg" alt="Heather — complementary views around the reef habitat." width="600" height="450" loading="lazy">
       </a>
-      <figcaption>Heather — complementary views around the reef habitat.</figcaption>
+      <figcaption>Heather</figcaption>
     </figure>
     <figure class="doc-slide" role="group" aria-roledescription="slide" aria-label="3 of 8">
       <a href="../../assets/nemoreefrecord/habitat-view-03.jpg" target="_blank" rel="noopener" aria-label="Open habitat photograph 3 at full size (new tab)">
         <img src="../../assets/nemoreefrecord/habitat-thumb-03.jpg" alt="Jules — anemones within the observation volume." width="600" height="450" loading="lazy">
       </a>
-      <figcaption>Jules — anemones within the observation volume.</figcaption>
+      <figcaption>Jules</figcaption>
     </figure>
     <figure class="doc-slide" role="group" aria-roledescription="slide" aria-label="4 of 8">
       <a href="../../assets/nemoreefrecord/habitat-view-04.jpg" target="_blank" rel="noopener" aria-label="Open habitat photograph 4 at full size (new tab)">
         <img src="../../assets/nemoreefrecord/habitat-thumb-04.jpg" alt="Cooks Alannah — camera structure above the reef habitat." width="600" height="450" loading="lazy">
       </a>
-      <figcaption>Cooks Alannah — camera structure above the reef habitat.</figcaption>
+      <figcaption>Cooks Alannah</figcaption>
     </figure>
     <figure class="doc-slide" role="group" aria-roledescription="slide" aria-label="5 of 8">
       <a href="../../assets/nemoreefrecord/habitat-view-05.jpg" target="_blank" rel="noopener" aria-label="Open habitat photograph 5 at full size (new tab)">
         <img src="../../assets/nemoreefrecord/habitat-thumb-05.jpg" alt="Isla’s Marker — reef habitat framed by the mounted cameras." width="600" height="450" loading="lazy">
       </a>
-      <figcaption>Isla’s Marker — reef habitat framed by the mounted cameras.</figcaption>
+      <figcaption>Isla’s Marker</figcaption>
     </figure>
     <figure class="doc-slide" role="group" aria-roledescription="slide" aria-label="6 of 8">
       <a href="../../assets/nemoreefrecord/habitat-view-06.jpg" target="_blank" rel="noopener" aria-label="Open habitat photograph 6 at full size (new tab)">
         <img src="../../assets/nemoreefrecord/habitat-thumb-06.jpg" alt="Hilton Yellow Fiona — fish within the recording area." width="600" height="450" loading="lazy">
       </a>
-      <figcaption>Hilton Yellow Fiona — fish within the recording area.</figcaption>
+      <figcaption>Hilton Yellow Fiona</figcaption>
     </figure>
     <figure class="doc-slide" role="group" aria-roledescription="slide" aria-label="7 of 8">
       <a href="../../assets/nemoreefrecord/habitat-view-07.jpg" target="_blank" rel="noopener" aria-label="Open habitat photograph 7 at full size (new tab)">
         <img src="../../assets/nemoreefrecord/habitat-thumb-07.jpg" alt="Hibiscus — anemone habitat and surrounding reef fish." width="600" height="450" loading="lazy">
       </a>
-      <figcaption>Hibiscus — anemone habitat and surrounding reef fish.</figcaption>
+      <figcaption>Hibiscus</figcaption>
     </figure>
     <figure class="doc-slide" role="group" aria-roledescription="slide" aria-label="8 of 8">
       <a href="../../assets/nemoreefrecord/habitat-view-08.jpg" target="_blank" rel="noopener" aria-label="Open habitat photograph 8 at full size (new tab)">
         <img src="../../assets/nemoreefrecord/habitat-thumb-08.jpg" alt="Rivermouth 3 — camera coverage over the reef habitat." width="600" height="450" loading="lazy">
       </a>
-      <figcaption>Rivermouth 3 — camera coverage over the reef habitat.</figcaption>
+      <figcaption>Rivermouth 3</figcaption>
     </figure>
   </div>
 </div>
